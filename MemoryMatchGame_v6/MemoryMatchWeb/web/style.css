@@ -1,0 +1,20 @@
+body {
+    margin: 0;
+    padding: 40px;
+    background: #111;
+    color: #eee;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+#terminal {
+    height: 600px;
+    padding: 12px;
+    background: #000;
+    border: 1px solid #333;
+    border-radius: 8px;
+}
